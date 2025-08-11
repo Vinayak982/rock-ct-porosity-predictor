@@ -90,7 +90,7 @@ numpy
 ## ✍️ Credits
 
 - U-Net implementation in PyTorch  
-- Developed by **Yash Kumar Jha**  
+- Developed by **Vinayak Mishra**  
 
 ---
 
